@@ -9,7 +9,7 @@ Start with a project overview, then follow its monthly journal. Detailed activit
 | Project | Description | Recorded period | Latest delivery |
 | --- | --- | --- | --- |
 | [Exchange Matching](exchange-matching/README.md) | BTC/USD exchange with a separate API and matching worker | July–November 2026 | Available, reserved, and total wallet balances, merged on November 6 |
-| [React Dash](react-dash/README.md) | Frontend-only Sales Event analytics dashboard with fixture/API loading and browser exports | October 2023–November 2026 | Optional Sales API evidence automation, merged on November 4 |
+| [React Dash](react-dash/README.md) | Frontend-only Sales Event analytics dashboard with fixture/API loading and browser exports | October 2023–December 2026 | Recent-event ordering verification, merged on December 3 |
 | [Sales Event](sales-event-project/README.md) | Event-driven ticket sales backend with payments, ticket delivery, observability, and analytics exports | May–October 2026 | Analytics database exporter refactor and coverage, merged on October 14 |
 | [OptiFlow](OptiFlow/README.md) | Delivery optimization and statistical decision engine with heuristics, OR-Tools, and a local API | August–November 2026 | Modular NestJS backend, merged on November 13 |
 | [Operational Observability Platform](operational-observability-platform/README.md) | Local telemetry control plane with SLOs, incident investigation, and statistical risk views | August–October 2026 | Operational risk forecast, merged on October 5 |

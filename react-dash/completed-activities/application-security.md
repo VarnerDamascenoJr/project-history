@@ -14,7 +14,7 @@ PR #31 improved required fields, pending-submit locking, retry feedback, and com
 
 The optional API sends `X-API-Key`; only non-secret settings are selected for persistence. The key remains in page memory through loading/localization and is not included in preference storage. `VITE_*` settings are browser-visible and unsuitable for secrets. CFX3 aligned documentation and tests with the seeded development convention; it did not introduce real credentials into the history.
 
-CFX2's empty-response handling provides readable frontend fallback. The related backend serialization/status-code correction belongs to Sales Event and is not claimed as complete here.
+CFX2's empty-response handling provides readable frontend fallback. At the original November 7 import, the related Sales Event serialization correction had not been verified here. Later checks are reported in the [December journal](../2026-12.md) and open [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45).
 
 **References:** [PR #2](https://github.com/VarnerDamascenoJr/react-dash/pull/2), [PR #6](https://github.com/VarnerDamascenoJr/react-dash/pull/6), [PR #22](https://github.com/VarnerDamascenoJr/react-dash/pull/22), [PR #23](https://github.com/VarnerDamascenoJr/react-dash/pull/23), [PR #28](https://github.com/VarnerDamascenoJr/react-dash/pull/28), [PR #29](https://github.com/VarnerDamascenoJr/react-dash/pull/29), [PR #32](https://github.com/VarnerDamascenoJr/react-dash/pull/32).
 
@@ -22,7 +22,7 @@ CFX2's empty-response handling provides readable frontend fallback. The related 
 
 CFX5's PR #25 clears the API-key field before screenshots, disables traces/video in API and evidence specs, ignores generated evidence, and keeps the real-API path opt-in. The default browser suite uses an intercepted response rather than requiring credentials or a running backend.
 
-The latest optional-scenario run and five PNGs used a simulated HTTP server. They validate the browser workflow under that setup, not the real Sales service or all possible credential-exposure paths.
+The November 4 optional-scenario run and five PNGs used a simulated HTTP server. Later, PR #36 reported an isolated real-stack run and PR #41 recorded a further real-stack rehearsal; neither establishes every possible credential-exposure path.
 
 **References:** [PR #25](https://github.com/VarnerDamascenoJr/react-dash/pull/25), [evidence execution boundaries](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/docs/testing.md).
 

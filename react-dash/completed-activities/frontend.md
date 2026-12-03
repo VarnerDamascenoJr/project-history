@@ -33,3 +33,7 @@ PR #28 separated loading/settings and export orchestration into hooks. PR #29 ad
 PRs #31, #33, and #34 merged into intermediate branches in October. PRs #30 and #32 brought their stack into `main` on November 3. The [delivery register](validation-and-publication.md#delivery-register) retains both target branches and dates.
 
 **References:** [PR #28](https://github.com/VarnerDamascenoJr/react-dash/pull/28), [PR #29](https://github.com/VarnerDamascenoJr/react-dash/pull/29), [PR #30](https://github.com/VarnerDamascenoJr/react-dash/pull/30), [PR #31](https://github.com/VarnerDamascenoJr/react-dash/pull/31), [PR #32](https://github.com/VarnerDamascenoJr/react-dash/pull/32), [PR #33](https://github.com/VarnerDamascenoJr/react-dash/pull/33), [PR #34](https://github.com/VarnerDamascenoJr/react-dash/pull/34), [final shared component boundaries](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/docs/reusability.md).
+
+## Recent ordering and empty-response regression
+
+On 2026-11-19, [PR #39](https://github.com/VarnerDamascenoJr/react-dash/pull/39) set newest-first table ordering by timestamp instant, kept manual sorting and preserved raw JSON/CSV order. [PR #40](https://github.com/VarnerDamascenoJr/react-dash/pull/40) added browser coverage for falling back after an empty successful API response. The [December journal](../2026-12.md) records later verification rather than a second implementation.

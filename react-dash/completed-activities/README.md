@@ -1,8 +1,8 @@
 # Recorded Activities — React Dash
 
-[Project overview](../README.md) · [September journal](../2026-09.md) · [October journal](../2026-10.md) · [November journal](../2026-11.md)
+[Project overview](../README.md) · [September journal](../2026-09.md) · [October journal](../2026-10.md) · [November journal](../2026-11.md) · [December journal](../2026-12.md)
 
-Imported on **2026-11-07** from the source Git history, committed documentation, and descriptions of all **34 merged PRs** at baseline `fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2`.
+Imported on **2026-11-07** through `fa02c9d` (34 merged PRs); updated on **2026-12-03** through `3beb799` (44 merged PRs). The update uses source Git, PR descriptions, CI results and the dated verification reports.
 
 ## Areas
 
@@ -17,6 +17,6 @@ Specific problems are sections within these four areas. Frontend replaces Backen
 
 ## Task and evidence boundaries
 
-Preserve RD0–RD5, RD4.1, and CFX1–CFX9 as original identifiers. This is a delivery archive, not a replacement backlog or a claim that every planned item is complete. RD4.1 remains in progress in the source; several CFX items are cross-repository or have unverified acceptance criteria. See the [import boundary and open work](../README.md#import-boundary-and-open-work).
+Preserve RD0–RD5, RD4.1, and CFX1–CFX9 as original identifiers. Earlier uncertainty is historical. The updated source baseline records verification of CFX5–CFX8; the cross-repository verification report in [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) remained open at this update. See the [import boundary](../README.md#import-boundary-and-open-work).
 
-Validation counts belong to their dated candidates. The latest optional API validation used simulated data; it is not real-backend integration evidence. Earlier execution notes and PR descriptions may retain instructions from their original stage and do not authorize new publication.
+The November 4 API evidence used a simulated server; the later December 1 rehearsal used a real isolated Sales stack. Validation counts belong to their dated candidates and are not new runs for this history update.

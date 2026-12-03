@@ -3,9 +3,9 @@
 A frontend-only analytics dashboard for the `sales-analytics-export.v1` contract produced by Sales Event. The default experience uses a versioned local fixture; an optional API path loads operational analytics for viewing and browser-side export.
 
 **Source:** [VarnerDamascenoJr/react-dash](https://github.com/VarnerDamascenoJr/react-dash)  
-**Local checkout:** `/home/varner/aprendizagem/projetos/react-dash`  
-**History imported:** 2026-11-07  
-**Source baseline:** [`fa02c9d`](https://github.com/VarnerDamascenoJr/react-dash/commit/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2), the merge of [PR #25](https://github.com/VarnerDamascenoJr/react-dash/pull/25) into `main` on 2026-11-04 in `America/Fortaleza`.
+**History imported:** 2026-11-07; updated 2026-12-03
+
+**Source baseline:** [`3beb799`](https://github.com/VarnerDamascenoJr/react-dash/commit/3beb79917e5da51db82073897652cfb6b172b68c), the merge of [PR #44](https://github.com/VarnerDamascenoJr/react-dash/pull/44) into `main` on 2026-12-03 in `America/Fortaleza`.
 
 ## Reading guide
 
@@ -21,7 +21,8 @@ A frontend-only analytics dashboard for the `sales-analytics-export.v1` contract
 | [September 2026](2026-09.md) | Sales analytics, exports, responsive UI, style checks, and browser coverage |
 | [October 2026](2026-10.md) | Integrated-demo findings, fallback, localization, CI, and stacked refactors |
 | [November 2026](2026-11.md) | Main-branch integrations and optional Sales API evidence automation |
-| [Activity archive](completed-activities/README.md) | Four broad areas, task boundaries, validation, and the 34-PR delivery register |
+| [December 2026](2026-12.md) | Live-stack rehearsal, clean browser verification, and cross-repository checks |
+| [Activity archive](completed-activities/README.md) | Four broad areas, task boundaries, validation, and the 44-PR delivery register |
 
 ## Technical context and decisions
 
@@ -36,15 +37,17 @@ React 18, TypeScript, Vite, MUI/Data Grid, Recharts, Sass, i18next, Vitest, and 
 
 ## Latest recorded validation
 
-On **2026-11-04**, [PR #25](https://github.com/VarnerDamascenoJr/react-dash/pull/25) reports **76 Vitest tests** and **28 baseline browser tests** passing, with **2 optional API tests skipped** without a credential. Those optional scenarios and five PNG captures passed separately against a **simulated HTTP server**, not the real Sales backend. Local runs used installed Chrome with a temporary configuration because of the host's Playwright Chromium support limit.
+On **2026-12-01**, an isolated Sales stack generated 50 sales and 470 events. The real API evidence capture passed, as did all 32 E2E cases with the API enabled on desktop and mobile. The unit suite passed 82 tests with one worker after two initial timeouts under concurrent load. A clean Ubuntu 24.04 Playwright container run passed 30 browser tests, with two live API cases skipped. The container supplied system dependencies; the Ubuntu 20.04 host required a compatibility override. See [December](2026-12.md) and [validation](completed-activities/validation-and-publication.md#december-verification) for boundaries and sources.
 
-Lint, type checking, additional E2E compilation, style-unit checks, and build passed according to the PR. [Main CI](https://github.com/VarnerDamascenoJr/react-dash/actions/runs/41945863657) succeeded at the recorded baseline; that workflow runs lint, type checking, and Vitest. It does not establish browser/build results. Known Recharts JSDOM, bundle-size, and Browserslist warnings remain documented. See [validation and publication](completed-activities/validation-and-publication.md) for candidate-specific counts and limits.
-
-These results are imported evidence. No application tests, build, audit, or real-backend rehearsal were rerun to create this history.
+On **2026-12-03**, focused table-order tests passed in desktop and mobile, and the backend API, CLI, and dashboard loaded a 470-event dataset with `limit=10000`. The CFX1–CFX4 and CFX9 cross-repository checks were reported in [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45), which was **open, not merged**, when this history was updated. The limit was 10,000; the dataset contained 470 events. No application tests were rerun to create this history update.
 
 ## Import boundary and open work
 
-The import uses `origin/main` at `fa02c9d`, confirmed against GitHub. The source checkout remains on `refactor/shared-components-utils` at `a7fa030`; it is eight commits behind the recorded baseline. No checkout switch or source edits were needed. All **34 merged PRs** are reachable from the baseline, including PRs #31, #33, and #34 first merged into intermediate branches.
+The original import covered 34 merged PRs through `fa02c9d`; this update adds PRs #35–#44 through `3beb799`, for 44 merged PRs. PRs #35–#40 changed code or tooling in November; PRs #41–#44 recorded subsequent verification in December. Earlier uncertainty about CFX5–CFX8 is historical, not the status at the updated baseline. See the [active source backlog](https://github.com/VarnerDamascenoJr/react-dash/blob/3beb79917e5da51db82073897652cfb6b172b68c/docs/analytics-dashboard-backlog.md) for merged status; the cross-repository closure report is proposed in open PR #45.
+
+## Original import assessment (2026-11-07)
+
+The following assessment records the state understood at the original import and is superseded by the later verification above.
 
 The source backlog mixes original planning with later progress. RD1, RD3, RD4, and RD5 explicitly describe completion; RD0 retains a completion criterion. RD2's technical base and later UI controls are delivered, but its original wiring note remains. RD4.1 is still described as in progress despite its completed sub-deliveries. This history does not rewrite those statuses.
 
@@ -60,9 +63,8 @@ The source backlog mixes original planning with later progress. RD1, RD3, RD4, a
 | CFX8 | Newest-first table ordering is a recorded request; no verified completion imported. |
 | CFX9 | Demo-state reset is cross-repository planning; no verified completion imported. |
 
-The authoritative task descriptions remain in the [source backlog](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/docs/analytics-dashboard-backlog.md). Historical recommendations are not new task-completion decisions. No local React Dash report directory was found under `/home/varner/.codex/reports`; the October rehearsal path recorded in the source was unavailable here. PR descriptions and committed documentation supply the dated evidence, with successful latest CI checked separately.
 
-## Source documentation at the baseline
+## Source documentation at the original import
 
 - [Project README](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/README.md)
 - [Architecture](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/docs/architecture.md)

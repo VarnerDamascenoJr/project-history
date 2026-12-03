@@ -27,7 +27,7 @@ Dates below are PR merge dates in `America/Fortaleza`. The counts come from each
 
 Earlier PRs list validation commands without numeric totals. Their descriptions remain the source for those claims; no counts were reconstructed from test files or commit messages.
 
-## Latest API evidence and execution limits
+## November 4 API evidence and execution limits
 
 PR #25 reports passing lint, type checking, extra E2E compilation, style checks, production build, and whitespace checks. Production JS/CSS hashes remained unchanged. Both optional scenarios and the command producing five PNGs passed against a simulated HTTP server using the fixture. The real Sales backend was not running.
 
@@ -37,7 +37,7 @@ Browser execution used installed Chrome with a temporary 90-second setting becau
 
 ## Delivery register
 
-Every merged PR reachable from the baseline appears once below. Dates are GitHub merge timestamps converted to `America/Fortaleza`. Target branches distinguish intermediate branch deliveries from arrival on `main`; implementation commits can predate either event. PRs are ordered by merge date, not numeric ID.
+Every merged PR reachable from the updated baseline appears once below. Dates are GitHub merge timestamps converted to `America/Fortaleza`. Target branches distinguish intermediate branch deliveries from arrival on `main`; implementation commits can predate either event. PRs are ordered by merge date, not numeric ID.
 
 | PR | Merge date | Target branch | Delivered concern |
 | --- | --- | --- | --- |
@@ -75,9 +75,27 @@ Every merged PR reachable from the baseline appears once below. Dates are GitHub
 | [PR #30](https://github.com/VarnerDamascenoJr/react-dash/pull/30) | 2026-11-03 | `main` | Context-owned types and chart contracts |
 | [PR #32](https://github.com/VarnerDamascenoJr/react-dash/pull/32) | 2026-11-03 | `main` | Shared UI and utility consolidation |
 | [PR #25](https://github.com/VarnerDamascenoJr/react-dash/pull/25) | 2026-11-04 | `main` | Optional Sales API evidence automation |
+| [PR #35](https://github.com/VarnerDamascenoJr/react-dash/pull/35) | 2026-11-17 | `main` | Documentation, skills and expanded CI |
+| [PR #36](https://github.com/VarnerDamascenoJr/react-dash/pull/36) | 2026-11-18 | `main` | Live API screenshot and export evidence |
+| [PR #37](https://github.com/VarnerDamascenoJr/react-dash/pull/37) | 2026-11-18 | `main` | Clean-copy Playwright verification command |
+| [PR #38](https://github.com/VarnerDamascenoJr/react-dash/pull/38) | 2026-11-19 | `main` | Scoped JSDOM chart mocks |
+| [PR #39](https://github.com/VarnerDamascenoJr/react-dash/pull/39) | 2026-11-19 | `main` | Recent events first and preserved export order |
+| [PR #40](https://github.com/VarnerDamascenoJr/react-dash/pull/40) | 2026-11-20 | `main` | Empty API response browser regression |
+| [PR #41](https://github.com/VarnerDamascenoJr/react-dash/pull/41) | 2026-12-01 | `main` | Record live API rehearsal |
+| [PR #42](https://github.com/VarnerDamascenoJr/react-dash/pull/42) | 2026-12-01 | `main` | Record clean Playwright verification |
+| [PR #43](https://github.com/VarnerDamascenoJr/react-dash/pull/43) | 2026-12-01 | `main` | Record chart-warning verification |
+| [PR #44](https://github.com/VarnerDamascenoJr/react-dash/pull/44) | 2026-12-03 | `main` | Record event ordering verification |
+
+## December verification
+
+The [December journal](../2026-12.md) records the 2026-12-01 isolated live Sales API run (50 sales, 470 events, 32 passing browser tests), the 82-test unit rerun, the Ubuntu 24.04 clean-container run (30 passed, two skipped) and chart checks. The container already included browser system dependencies; Ubuntu 20.04 host runs used a compatibility override. The first unit run had two load-related timeouts before the successful rerun.
+
+On 2026-12-03 the event-order regression passed in desktop and mobile. Cross-repository checks reported in [open PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) covered serialization failure, key roles, demo generation and isolated database reset. Its `limit=10000` export contained 470 events. These are dated source reports, not checks rerun to prepare this history.
 
 ## Integration and import boundary
 
-PR #31 merged into `refactor/domain-types`; PRs #33 and #34 merged into `refactor/shared-components-utils`. They reached `main` through PRs #30 and #32 on November 3. The latest main delivery is PR #25 on November 4, not PR #34 despite its higher number.
+PR #31 merged into `refactor/domain-types`; PRs #33 and #34 merged into `refactor/shared-components-utils`. They reached `main` through PRs #30 and #32 on November 3. At the original import, the latest main delivery was PR #25 on November 4, not PR #34 despite its higher number.
 
 The source baseline is [`fa02c9d`](https://github.com/VarnerDamascenoJr/react-dash/commit/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2). The history import preserves original task identifiers and dated limits, leaves task closure to the source backlog, and does not publish changes in the source application repository.
+
+The 2026-12-03 update extends the baseline to [`3beb799`](https://github.com/VarnerDamascenoJr/react-dash/commit/3beb79917e5da51db82073897652cfb6b172b68c), including PRs #35–#44. PR #45 remained open and is excluded from the merged register.

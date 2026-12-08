@@ -10,11 +10,13 @@ PR #31 improved required fields, pending-submit locking, retry feedback, and com
 
 **References:** [June journal](../2026-06.md), [PR #19](https://github.com/VarnerDamascenoJr/react-dash/pull/19), [PR #31](https://github.com/VarnerDamascenoJr/react-dash/pull/31), [auth coverage and limits](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/docs/testing.md).
 
+On 2026-12-05, PR #46 increased the logout test timeout to 60 seconds and retained failure traces for the auth tests. Login, logout, and session-cleanup coverage was exercised on desktop and mobile. The timeout investigation remains open under CFX10. [PR #46](https://github.com/VarnerDamascenoJr/react-dash/pull/46) · [December journal](../2026-12.md#2026-12-05--improve-logout-test-diagnostics-and-update-the-backlog)
+
 ## API-key handling and fallback
 
 The optional API sends `X-API-Key`; only non-secret settings are selected for persistence. The key remains in page memory through loading/localization and is not included in preference storage. `VITE_*` settings are browser-visible and unsuitable for secrets. CFX3 aligned documentation and tests with the seeded development convention; it did not introduce real credentials into the history.
 
-CFX2's empty-response handling provides readable frontend fallback. At the original November 7 import, the related Sales Event serialization correction had not been verified here. Later checks are reported in the [December journal](../2026-12.md) and open [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45).
+CFX2's empty-response handling provides readable frontend fallback. At the original November 7 import, the related Sales Event serialization correction had not been verified here. Later checks covered the API's JSON `500` on encoding failure and the dashboard's fallback on an empty `200`. The report merged on December 5. [December journal](../2026-12.md) · [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45)
 
 **References:** [PR #2](https://github.com/VarnerDamascenoJr/react-dash/pull/2), [PR #6](https://github.com/VarnerDamascenoJr/react-dash/pull/6), [PR #22](https://github.com/VarnerDamascenoJr/react-dash/pull/22), [PR #23](https://github.com/VarnerDamascenoJr/react-dash/pull/23), [PR #28](https://github.com/VarnerDamascenoJr/react-dash/pull/28), [PR #29](https://github.com/VarnerDamascenoJr/react-dash/pull/29), [PR #32](https://github.com/VarnerDamascenoJr/react-dash/pull/32).
 

@@ -85,12 +85,16 @@ Every merged PR reachable from the updated baseline appears once below. Dates ar
 | [PR #42](https://github.com/VarnerDamascenoJr/react-dash/pull/42) | 2026-12-01 | `main` | Record clean Playwright verification |
 | [PR #43](https://github.com/VarnerDamascenoJr/react-dash/pull/43) | 2026-12-01 | `main` | Record chart-warning verification |
 | [PR #44](https://github.com/VarnerDamascenoJr/react-dash/pull/44) | 2026-12-03 | `main` | Record event ordering verification |
+| [PR #46](https://github.com/VarnerDamascenoJr/react-dash/pull/46) | 2026-12-05 | `main` | Increase the logout test timeout, retain auth failure traces, and track CFX10 |
+| [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) | 2026-12-05 | `main` | Record cross-repository verification for CFX1–CFX4 and CFX9 and refresh CFX5/CFX6 references |
 
 ## December verification
 
 The [December journal](../2026-12.md) records the 2026-12-01 isolated live Sales API run (50 sales, 470 events, 32 passing browser tests), the 82-test unit rerun, the Ubuntu 24.04 clean-container run (30 passed, two skipped) and chart checks. The container already included browser system dependencies; Ubuntu 20.04 host runs used a compatibility override. The first unit run had two load-related timeouts before the successful rerun.
 
-On 2026-12-03 the event-order regression passed in desktop and mobile. Cross-repository checks reported in [open PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) covered serialization failure, key roles, demo generation and isolated database reset. Its `limit=10000` export contained 470 events. These are dated source reports, not checks rerun to prepare this history.
+On 2026-12-03 the event-order regression passed on desktop and mobile. The cross-repository checks merged on December 5 covered serialization, key roles, demo generation, and isolated database reset. The export requested with `limit=10000` contained 470 events. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) · [PR #45 checks](https://github.com/VarnerDamascenoJr/react-dash/actions/runs/47219673971/job/144658294324)
+
+PR #46 reports 82 unit tests passing and 30 browser tests passing with one worker, with two live-API cases skipped. The logout scenario passed 10 repetitions per browser profile and five more per profile alongside a frontend build. The full suites ran before rebasing. GitHub recorded a successful Frontend checks job, and CFX10 remains open for root-cause investigation. [PR #46](https://github.com/VarnerDamascenoJr/react-dash/pull/46) · [PR #46 checks](https://github.com/VarnerDamascenoJr/react-dash/actions/runs/47528619514/job/145700624965)
 
 ## Integration and import boundary
 
@@ -98,4 +102,4 @@ PR #31 merged into `refactor/domain-types`; PRs #33 and #34 merged into `refacto
 
 The source baseline is [`fa02c9d`](https://github.com/VarnerDamascenoJr/react-dash/commit/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2). The history import preserves original task identifiers and dated limits, leaves task closure to the source backlog, and does not publish changes in the source application repository.
 
-The 2026-12-03 update extends the baseline to [`3beb799`](https://github.com/VarnerDamascenoJr/react-dash/commit/3beb79917e5da51db82073897652cfb6b172b68c), including PRs #35–#44. PR #45 remained open and is excluded from the merged register.
+The 2026-12-03 update extended the baseline to `3beb799` with PRs #35–#44. The 2026-12-08 update records both December 5 merges in order, PR #46 at `043a599` followed by PR #45 at `91c14bd`. The register now covers 46 PRs. [December 3 baseline](https://github.com/VarnerDamascenoJr/react-dash/commit/3beb79917e5da51db82073897652cfb6b172b68c) · [December 5 baseline](https://github.com/VarnerDamascenoJr/react-dash/commit/91c14bd08770d593ed9b65f22f1432b89035d49c)

@@ -3,9 +3,9 @@
 A frontend-only analytics dashboard for the `sales-analytics-export.v1` contract produced by Sales Event. The default experience uses a versioned local fixture; an optional API path loads operational analytics for viewing and browser-side export.
 
 **Source:** [VarnerDamascenoJr/react-dash](https://github.com/VarnerDamascenoJr/react-dash)  
-**History imported:** 2026-11-07; updated 2026-12-03
+**History imported** on 2026-11-07 and updated on 2026-12-08.
 
-**Source baseline:** [`3beb799`](https://github.com/VarnerDamascenoJr/react-dash/commit/3beb79917e5da51db82073897652cfb6b172b68c), the merge of [PR #44](https://github.com/VarnerDamascenoJr/react-dash/pull/44) into `main` on 2026-12-03 in `America/Fortaleza`.
+**Source baseline** is the 2026-12-05 merge of PR #45 into `main` in `America/Fortaleza`. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) · [`91c14bd`](https://github.com/VarnerDamascenoJr/react-dash/commit/91c14bd08770d593ed9b65f22f1432b89035d49c)
 
 ## Reading guide
 
@@ -21,8 +21,8 @@ A frontend-only analytics dashboard for the `sales-analytics-export.v1` contract
 | [September 2026](2026-09.md) | Sales analytics, exports, responsive UI, style checks, and browser coverage |
 | [October 2026](2026-10.md) | Integrated-demo findings, fallback, localization, CI, and stacked refactors |
 | [November 2026](2026-11.md) | Main-branch integrations and optional Sales API evidence automation |
-| [December 2026](2026-12.md) | Live-stack rehearsal, clean browser verification, and cross-repository checks |
-| [Activity archive](completed-activities/README.md) | Four broad areas, task boundaries, validation, and the 44-PR delivery register |
+| [December 2026](2026-12.md) | Live-stack rehearsal, browser verification, logout test diagnostics, and cross-repository checks |
+| [Activity archive](completed-activities/README.md) | Task boundaries, validation, and the 46-PR delivery register |
 
 ## Technical context and decisions
 
@@ -39,11 +39,28 @@ React 18, TypeScript, Vite, MUI/Data Grid, Recharts, Sass, i18next, Vitest, and 
 
 On **2026-12-01**, an isolated Sales stack generated 50 sales and 470 events. The real API evidence capture passed, as did all 32 E2E cases with the API enabled on desktop and mobile. The unit suite passed 82 tests with one worker after two initial timeouts under concurrent load. A clean Ubuntu 24.04 Playwright container run passed 30 browser tests, with two live API cases skipped. The container supplied system dependencies; the Ubuntu 20.04 host required a compatibility override. See [December](2026-12.md) and [validation](completed-activities/validation-and-publication.md#december-verification) for boundaries and sources.
 
-On **2026-12-03**, focused table-order tests passed in desktop and mobile, and the backend API, CLI, and dashboard loaded a 470-event dataset with `limit=10000`. The CFX1–CFX4 and CFX9 cross-repository checks were reported in [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45), which was **open, not merged**, when this history was updated. The limit was 10,000; the dataset contained 470 events. No application tests were rerun to create this history update.
+On **2026-12-03**, focused table-order tests passed on desktop and mobile. The backend API, CLI, and dashboard loaded a 470-event dataset with `limit=10000`. The cross-repository results were merged into the backlog on **2026-12-05**. [December journal](2026-12.md) · [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45)
 
-## Import boundary and open work
+The logout test change merged on **2026-12-05** reports passing repeated desktop and mobile runs, including runs alongside a frontend build. The original timeout did not recur during those checks, and its cause remains open under CFX10. [December journal](2026-12.md#2026-12-05--improve-logout-test-diagnostics-and-update-the-backlog) · [PR #46](https://github.com/VarnerDamascenoJr/react-dash/pull/46)
 
-The original import covered 34 merged PRs through `fa02c9d`; this update adds PRs #35–#44 through `3beb799`, for 44 merged PRs. PRs #35–#40 changed code or tooling in November; PRs #41–#44 recorded subsequent verification in December. Earlier uncertainty about CFX5–CFX8 is historical, not the status at the updated baseline. See the [active source backlog](https://github.com/VarnerDamascenoJr/react-dash/blob/3beb79917e5da51db82073897652cfb6b172b68c/docs/analytics-dashboard-backlog.md) for merged status; the cross-repository closure report is proposed in open PR #45.
+## Backlog at the 2026-12-05 baseline
+
+The active source backlog records CFX1–CFX9 as verified. CFX10 remains open after the logout test mitigation. The original RD0–RD5 plan, including RD4.1, is preserved in the historical planning snapshot. [Active source backlog](https://github.com/VarnerDamascenoJr/react-dash/blob/91c14bd08770d593ed9b65f22f1432b89035d49c/docs/analytics-dashboard-backlog.md) · [Historical planning snapshot](https://github.com/VarnerDamascenoJr/react-dash/blob/91c14bd08770d593ed9b65f22f1432b89035d49c/docs/archive/analytics-dashboard-history.md)
+
+| ID | Status | Recorded evidence |
+| --- | --- | --- |
+| CFX1 | Verified | Sales Event serialization tests and a 470-event export requested with `limit=10000`. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) |
+| CFX2 | Verified | Sales Event returns a JSON `500` on encoding failure. React Dash handles an empty `200` response with a fallback. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) |
+| CFX3 | Verified | The isolated Sales API returned `200` for the seeded support key and `401` for an invalid key. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) |
+| CFX4 | Verified | Generator tests passed and the isolated run produced 50 sales. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) |
+| CFX5 | Verified | The live Sales API rehearsal produced screenshots and browser exports. [PR #41](https://github.com/VarnerDamascenoJr/react-dash/pull/41) |
+| CFX6 | Verified | A fresh checkout with an empty browser cache passed in the Playwright container. [PR #42](https://github.com/VarnerDamascenoJr/react-dash/pull/42) |
+| CFX7 | Verified | Unit tests passed without Recharts dimension warnings. Browser chart exports passed on desktop and mobile. [PR #43](https://github.com/VarnerDamascenoJr/react-dash/pull/43) |
+| CFX8 | Verified | The table starts newest first, supports manual sorting, and preserves source order in JSON and CSV exports. [PR #44](https://github.com/VarnerDamascenoJr/react-dash/pull/44) |
+| CFX9 | Verified | The Postgres integration test covered scoped, repeatable, atomic demo reset and run isolation. [PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45) |
+| CFX10 | Open, test mitigated | The logout test allows 60 seconds and retains auth traces on failure. The original desktop timeout still needs a confirmed cause. [PR #46](https://github.com/VarnerDamascenoJr/react-dash/pull/46) |
+
+The history includes all 46 merged PRs through this baseline, including the three PRs that originally merged into intermediate branches. [Delivery register](completed-activities/validation-and-publication.md#delivery-register)
 
 ## Original import assessment (2026-11-07)
 

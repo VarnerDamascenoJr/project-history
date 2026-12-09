@@ -1,8 +1,8 @@
 # Recorded Activities — Sales Event
 
-[Project overview](../README.md) · [September journal](../2026-09.md) · [October journal](../2026-10.md)
+[Project overview](../README.md) · [September journal](../2026-09.md) · [October journal](../2026-10.md) · [November journal](../2026-11.md) · [December journal](../2026-12.md)
 
-Collected on **2026-11-10** from source Git, documentation, all **36 merged PRs**, available checks, and shared backlog records at baseline `d542ee346bcd3ededc746b6cb31cec33ee7d0eac`.
+The **2026-11-10** collection covered 36 merged PRs through `d542ee3`. The **2026-12-09** update adds eight merges through `0c671f5`, bringing the register to 44 merged PRs. The archive uses source Git, PR descriptions, CI results, and shared backlogs.
 
 ## Areas
 
@@ -19,10 +19,10 @@ Specific problems remain sections within these four areas. A PR may support more
 
 | Source | Identifiers preserved here | Import boundary |
 | --- | --- | --- |
-| [Portfolio backlog](https://github.com/VarnerDamascenoJr/OptiFlow/blob/08e775d7890c0b6ac873588c281caa574145b852/docs/portfolio-project-backlog.md) | P1.1–P1.7, P4.1, P4.3, P5.4 | P1 is Sales-owned; P4/P5 span repositories, so only Sales implementation is archived as a Sales delivery |
-| [Statistical backlog](https://github.com/VarnerDamascenoJr/OptiFlow/blob/08e775d7890c0b6ac873588c281caa574145b852/docs/portfolio-statistics-masters-backlog.md) | S1.1–S1.6 | Preserve checked work and statistical limits; OptiFlow consumers and integrated studies retain their own evidence |
-| [React Dash correction backlog](https://github.com/VarnerDamascenoJr/react-dash/blob/fa02c9d6a0c42cbcc02a8532e3efc25b60df49e2/docs/analytics-dashboard-backlog.md) | CFX1–CFX4; partial CFX9 context | Map verified Sales fixes without declaring every original cross-project criterion complete |
+| [Portfolio backlog](https://github.com/VarnerDamascenoJr/OptiFlow/blob/b96520fec39e2b865104e45b5c8e6dfeb511c096/docs/portfolio-project-backlog.md) | P1.1–P1.7, P4.1, P4.3, P5.4 | P1 is Sales-owned. The archive records the Sales contribution to P4/P5. |
+| [Statistical backlog](https://github.com/VarnerDamascenoJr/OptiFlow/blob/b96520fec39e2b865104e45b5c8e6dfeb511c096/docs/portfolio-statistics-masters-backlog.md) | S1.1–S1.6 | Tracks the statistical work, including the S1.5 stockout model refined in PR #38. |
+| [React Dash correction backlog](https://github.com/VarnerDamascenoJr/react-dash/blob/91c14bd08770d593ed9b65f22f1432b89035d49c/docs/analytics-dashboard-backlog.md) | CFX1–CFX4, CFX9 | Records the December verification of the Sales corrections and the cross-repository demo. |
 
-There is no project-local backlog in the inspected Sales checkout. This archive is a delivery record, not a newly assigned pending backlog. Shared task statuses were not edited, and planned verification commands were not treated as executed checks.
+The project overview summarizes the current shared backlog statuses, including the open Sales Event PR #45 for Tempo assertions across the approved sales journey. [Backlog at the December baseline](../README.md#backlog-at-the-2026-12-05-baseline)
 
-PR #15 was closed without merge. The available GitHub API metadata contains **37 PRs total and 36 merged**. The integration register includes single-parent PR integrations as well as two-parent merge commits and distinguishes direct CI commits from PR delivery.
+GitHub lists 46 PRs, of which 44 merged. PR #15 closed without merge and PR #45 remains open. The register includes single-parent PR integrations and two-parent merges. [Delivery register](validation-and-publication.md#delivery-register)

@@ -25,10 +25,10 @@ Correlation remains available through HTTP, AMQP, persisted outbox state, and bu
 | CFX3 | Examples used keys that did not match seeds. Align docs/tests to seeded `dev-*` keys and add valid/invalid-key smoke in [PR #31](https://github.com/VarnerDamascenoJr/sales-event-project/pull/31). | PR validation reports shell syntax/tests, not a live execution of that smoke script. |
 | CFX4 | Demo generation depended on an ad hoc script. Add a versioned Go command/shell wrapper, focused tests, configurable waits/rate handling, and redacted configuration in [PR #32](https://github.com/VarnerDamascenoJr/sales-event-project/pull/32). | Dashboard instructions and visual evidence retain frontend ownership. |
 
-These IDs originate in the React Dash correction backlog. Delivered code is archived here without changing its task text or treating every shared acceptance criterion as newly satisfied.
+The November follow-ups added evidence for these corrections. PR #39 checks the exact safe JSON failure behavior and verifies that contextual error logs omit the API key. PR #40 verifies the seeded role matrix against the live endpoint. The December rehearsal records the integrated results. [PR #39](https://github.com/VarnerDamascenoJr/sales-event-project/pull/39) · [PR #40](https://github.com/VarnerDamascenoJr/sales-event-project/pull/40) · [December journal](../2026-12.md)
 
 ## Demo-state and assurance boundaries
 
-CFX9 requests broader demo isolation and explicit safe reset. The Sales generator offers `--reset-demo-inventory` for seeded inventory, but that does not establish removal of all old sales/events or coordinated dashboard-state cleanup. Preserve this as partial evidence rather than a closed task.
+CFX9 is verified in the shared backlog for the scoped reset and check-in isolation. PR #42 limits `--reset-demo-inventory` to the seeded event and ticket IDs, verifies that both tickets belong to the event, and updates both together. The regression checks cover unrelated inventory, failure without a partial reset, repeatability, and selection from the current run. Existing sales are preserved. [PR #42](https://github.com/VarnerDamascenoJr/sales-event-project/pull/42) · [Shared verification](https://github.com/VarnerDamascenoJr/react-dash/blob/91c14bd08770d593ed9b65f22f1432b89035d49c/docs/analytics-dashboard-backlog.md#cross-repository-verification)
 
 This history imports implementation and reported checks. It contains no new penetration test, dependency vulnerability scan, production hardening certification, or live provider validation.

@@ -4,7 +4,7 @@
 
 ## Evidence method
 
-Collected on **2026-11-10** from Git at `d542ee3`, source documentation, GitHub metadata/descriptions for all 37 PRs, available PR checks, the latest main run, and shared backlog records. There are **36 merged PRs**, all reachable from the baseline, and **one closed, unmerged PR (#15)**. Earlier direct commits are also recorded in the monthly journals.
+Collected on **2026-11-10** through `d542ee3` and updated on **2026-12-09** through `0c671f5` using source Git, PR descriptions, GitHub checks, and shared backlog records. There are **44 merged PRs** reachable from the December baseline. GitHub also records PR #15 as closed without merge and PR #45 as open.
 
 Dates use `America/Fortaleza`. GitHub `mergedAt` defines PR integration dates; author/commit dates identify implementation and direct delivery. PR #37's UTC merge date of October 15 is October 14 locally. PR descriptions can retain older proposed base branches or pre-merge statements; the final GitHub state determines the register.
 
@@ -39,6 +39,14 @@ Reported validation remains attributed to its candidate and original source. Thi
 | PR #35 | Reports Docker full Go tests, formatting/whitespace; PR check succeeded | HTTP metric contract preserved |
 | PR #36 | Reports shuffled package tests and **98.2% observability statement coverage**; PR/main checks succeeded | Exporter construction failures uncovered; percentage is package-specific |
 | PR #37 | Reports shuffled full Go tests, **100% analyticsdb statement coverage**, pre-refactor test success, byte-identical SQL, whitespace; PR/main checks succeeded | Reader tests use interface doubles, not external PostgreSQL; percentage is package-specific |
+| PR #38 | Reports Go tests, vet, lint, and isolated Compose integration passing | Numerical tests cover high-demand probabilities and a full export. The normal approximation applies above 10 billion expected demand. |
+| PR #39 | Reports Go tests, vet, and lint passing | Tests safe JSON and contextual logging for a forced serialization failure. |
+| PR #40 | Reports isolated integration and desktop/mobile React Dash Sales API cases passing | Additional lint with the integration tag reported two existing unused helpers. |
+| PR #41 | Reports launcher smoke from `/tmp`, full integration, and React Dash desktop/mobile checks passing | The isolated run generated 50 sales and 470 events. |
+| PR #42 | Reports disposable Postgres regression, one-sale smoke, and backend integration passing | Covers repeatable and atomic seeded inventory reset and run-specific check-ins. |
+| PR #43 | Reports a correlated synthetic sale across isolated Sales and platform stacks | Loki returned API and worker logs without parser errors after correcting the query. |
+| PR #44 | Reports full Go unit tests and the focused real-RabbitMQ test passing | Verifies a broker hop. The full Tempo journey test is proposed in open PR #45. |
+| PR #46 | Reports Go unit tests, lint, full isolated Sales integration, and OptiFlow import and execution passing | The planning export was generated from three integration-test sales. |
 
 PR checks below are the conclusions returned during collection, not a claim that every historical run passed. An empty check list means no check was returned, not that a test run was proven absent or successful.
 
@@ -47,6 +55,8 @@ PR checks below are the conclusions returned during collection, not a claim that
 The [failed PR run](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/36425014523) at `b341c18` failed inside `make test` while Docker tried to download `golang:1.22-alpine`. Its log records a Docker Hub token-request connection reset and Docker exit 125. Go tests did not start; lint, network creation, integration, and image builds were skipped. Keep that failure visible alongside the local validation claims. A later green main run does not retroactively change this candidate's conclusion.
 
 ### Latest main validation
+
+The December 5 workflow at `0c671f5` succeeded. It runs unit tests, lint, integration tests, and runtime image builds, and then cleans up Compose. The December 3 shared rehearsal is separately attributed to Sales Event `3c7e7dc` and the React Dash verification PR. [December main CI](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/47562921919) · [Workflow at `0c671f5`](https://github.com/VarnerDamascenoJr/sales-event-project/blob/0c671f532c0eeffec97bb0f9136b4f271dd2f53c/.github/workflows/ci.yml) · [React Dash PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45)
 
 The [PR #37 run](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/38667791073) and [main run at `d542ee3`](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/38668042281) succeeded. The main job passed unit tests, lint, external-network setup, integration tests, and API/worker/retry-worker image builds; cleanup also passed. This matches the [committed workflow](https://github.com/VarnerDamascenoJr/sales-event-project/blob/d542ee346bcd3ededc746b6cb31cec33ee7d0eac/.github/workflows/ci.yml). It does not establish a dependency audit, production deployment, or a React Dash browser run.
 
@@ -67,7 +77,7 @@ The following are source-reported locations under `/Users/varnerdamasceno/github
 
 ## Delivery register
 
-Every merged PR appears exactly once, ordered by GitHub merge timestamp converted to `America/Fortaleza`. All final targets are `main`. Integration references are GitHub's `mergeCommit` objects; #14 and #16–#18 have one parent, so they must not be omitted by relying only on `git log --merges`. The other 32 entries have two-parent merge commits.
+Every merged PR appears exactly once, ordered by GitHub merge timestamp converted to `America/Fortaleza`. All final targets are `main`. Integration references are GitHub's `mergeCommit` objects. PRs #14 and #16–#18 have one parent. The other 40 entries have two-parent merge commits.
 
 | PR | Merge date | Target | Integration commit | Delivered concern | Available PR check |
 | --- | --- | --- | --- | --- | --- |
@@ -107,6 +117,18 @@ Every merged PR appears exactly once, ordered by GitHub merge timestamp converte
 | [PR #35](https://github.com/VarnerDamascenoJr/sales-event-project/pull/35) | 2026-10-13 | `main` | [`81c8f38`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/81c8f3875fe096186277f6ae7bf3223c06b6414a) | Separate HTTP metrics middleware from metric definitions | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/38482657073/job/115588695960) |
 | [PR #36](https://github.com/VarnerDamascenoJr/sales-event-project/pull/36) | 2026-10-13 | `main` | [`5497dcf`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/5497dcf2acda4dacc65b6a2a722b5e1f7789d539) | Cover logging, metrics and telemetry | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/38490012594/job/115612728388) |
 | [PR #37](https://github.com/VarnerDamascenoJr/sales-event-project/pull/37) | 2026-10-14 | `main` | [`d542ee3`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/d542ee346bcd3ededc746b6cb31cec33ee7d0eac) | Split export responsibilities and add tests | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/38667791073/job/116203600473) |
+| [PR #38](https://github.com/VarnerDamascenoJr/sales-event-project/pull/38) | 2026-11-20 | `main` | [`0942b56`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/0942b567de46da1af6c051dfc003f8b51a0cb7f0) | Correct large-demand Poisson stockout estimates | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/44743972922/job/136314395653) |
+| [PR #39](https://github.com/VarnerDamascenoJr/sales-event-project/pull/39) | 2026-11-20 | `main` | [`876017f`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/876017f33c482928e7124c49dbceff26a44e42e8) | Test safe analytics serialization failures and logging | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/44745879314/job/136320922991) |
+| [PR #40](https://github.com/VarnerDamascenoJr/sales-event-project/pull/40) | 2026-11-21 | `main` | [`28dad84`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/28dad84955afcc096190212fff21a3c606ff7135) | Verify seeded analytics roles against the live API | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/44940023059/job/136954955809) |
+| [PR #41](https://github.com/VarnerDamascenoJr/sales-event-project/pull/41) | 2026-11-21 | `main` | [`1ec6ed9`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/1ec6ed96f66d598eedc0b720c2986d4fec70251d) | Fix the demo generator launcher outside the repository root | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/44941023531/job/136958022363) |
+| [PR #42](https://github.com/VarnerDamascenoJr/sales-event-project/pull/42) | 2026-11-22 | `main` | [`f8f4728`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/f8f4728a93f855cdab663443e34fb5667e299235) | Scope demo inventory reset and isolate check-ins by run | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/45023567821/job/137211547301) |
+| [PR #43](https://github.com/VarnerDamascenoJr/sales-event-project/pull/43) | 2026-11-24 | `main` | [`d763fbe`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/d763fbe70a43e3106c0191fe703959ee5fd76418) | Correct the Loki correlation query for OTLP logs | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/45410140301/job/138501388897) |
+| [PR #44](https://github.com/VarnerDamascenoJr/sales-event-project/pull/44) | 2026-11-30 | `main` | [`3c7e7dc`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/3c7e7dc74c11520f191d7dcb3c1facfe6046e5a1) | Verify trace continuity and correlation over real RabbitMQ | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/46411671591/job/141823883127) |
+| [PR #46](https://github.com/VarnerDamascenoJr/sales-event-project/pull/46) | 2026-12-05 | `main` | [`0c671f5`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/0c671f532c0eeffec97bb0f9136b4f271dd2f53c) | Seed the missing sale item in the email retry integration fixture | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/47562637783/job/145807209105) |
+
+## Open correlation coverage
+
+Sales Event PR #45 proposes a Tempo-backed integration test for the approved sales journey. The candidate checks sale and reservation spans in one trace, and payment, outbox, ticket, and email spans in another trace linked by correlation and transaction IDs. It uses test Collector and Tempo services and logs email locally. Its GitHub check succeeded, and the PR was open on **2026-12-09**. [Sales Event PR #45](https://github.com/VarnerDamascenoJr/sales-event-project/pull/45) · [Candidate CI](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/46415422467/job/141836763366)
 
 ## Direct commits and publication boundary
 

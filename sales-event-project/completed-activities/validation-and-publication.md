@@ -4,7 +4,7 @@
 
 ## Evidence method
 
-Collected on **2026-11-10** through `d542ee3` and updated on **2026-12-09** through `0c671f5` using source Git, PR descriptions, GitHub checks, and shared backlog records. There are **44 merged PRs** reachable from the December baseline. GitHub also records PR #15 as closed without merge and PR #45 as open.
+The 2026-11-10 collection covered 36 merges through `d542ee3`. The 2026-12-09 update covered 44 through `0c671f5`. As of **2026-12-17**, **51 merged PRs** are reachable from `83a1df3`. PR #15 closed without a merge. Sources include Git history, PR descriptions, GitHub checks, and shared backlog records.
 
 Dates use `America/Fortaleza`. GitHub `mergedAt` defines PR integration dates; author/commit dates identify implementation and direct delivery. PR #37's UTC merge date of October 15 is October 14 locally. PR descriptions can retain older proposed base branches or pre-merge statements; the final GitHub state determines the register.
 
@@ -45,8 +45,15 @@ Reported validation remains attributed to its candidate and original source. Thi
 | PR #41 | Reports launcher smoke from `/tmp`, full integration, and React Dash desktop/mobile checks passing | The isolated run generated 50 sales and 470 events. |
 | PR #42 | Reports disposable Postgres regression, one-sale smoke, and backend integration passing | Covers repeatable and atomic seeded inventory reset and run-specific check-ins. |
 | PR #43 | Reports a correlated synthetic sale across isolated Sales and platform stacks | Loki returned API and worker logs without parser errors after correcting the query. |
-| PR #44 | Reports full Go unit tests and the focused real-RabbitMQ test passing | Verifies a broker hop. The full Tempo journey test is proposed in open PR #45. |
+| PR #44 | Reports full Go unit tests and the focused real-RabbitMQ test passing | Verifies a broker hop. PR #45 later added the Tempo journey test. |
 | PR #46 | Reports Go unit tests, lint, full isolated Sales integration, and OptiFlow import and execution passing | The planning export was generated from three integration-test sales. |
+| PR #45 | Go tests and the integration suite passed with PostgreSQL, RabbitMQ, Collector, and Tempo | The sender logged email locally. Integration lint excluded `unused` for two existing functions. |
+| PR #47 | Unit tests, lint, Go vet, and four integration tests passed on the feature branch | SMTP was disabled. The count applies to the feature branch before the merge. |
+| PR #48 | Retrieval and citation tests passed and entered CI | Model responses were simulated. |
+| PR #49 | Seven tests passed and 30 file ranges were checked across six questions | The regression covers the English payment approval query. |
+| PR #50 | Unit tests, lint, Go vet, retrieval tests, and six integration tests passed | Replay checks cover ticket identity and persistence. |
+| PR #51 | Unit tests, lint, Go vet, retrieval tests, and seven integration tests passed | Retry tests used a simulated sender and real database locks. |
+| PR #52 | Ten shuffled runs preserved 100% statement coverage of the processor constructor, handler, and delivery function | Coverage across `internal/worker` stayed at 34.4%. |
 
 PR checks below are the conclusions returned during collection, not a claim that every historical run passed. An empty check list means no check was returned, not that a test run was proven absent or successful.
 
@@ -55,6 +62,10 @@ PR checks below are the conclusions returned during collection, not a claim that
 The [failed PR run](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/36425014523) at `b341c18` failed inside `make test` while Docker tried to download `golang:1.22-alpine`. Its log records a Docker Hub token-request connection reset and Docker exit 125. Go tests did not start; lint, network creation, integration, and image builds were skipped. Keep that failure visible alongside the local validation claims. A later green main run does not retroactively change this candidate's conclusion.
 
 ### Latest main validation
+
+The seven merges after `0c671f5` each had a successful PR check and a successful push workflow on `main`. The [December journal](../2026-12.md) links the main runs by merge date. The [2026-12-17 run](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/50118154551) at `83a1df3` covered project retrieval and citations, Go tests, lint, integration tests, and image builds. [Workflow at `83a1df3`](https://github.com/VarnerDamascenoJr/sales-event-project/blob/83a1df359c004685f9ce9c237b82d8efa8085a7e/.github/workflows/ci.yml)
+
+### Earlier main validation
 
 The December 5 workflow at `0c671f5` succeeded. It runs unit tests, lint, integration tests, and runtime image builds, and then cleans up Compose. The December 3 shared rehearsal is separately attributed to Sales Event `3c7e7dc` and the React Dash verification PR. [December main CI](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/47562921919) · [Workflow at `0c671f5`](https://github.com/VarnerDamascenoJr/sales-event-project/blob/0c671f532c0eeffec97bb0f9136b4f271dd2f53c/.github/workflows/ci.yml) · [React Dash PR #45](https://github.com/VarnerDamascenoJr/react-dash/pull/45)
 
@@ -77,7 +88,7 @@ The following are source-reported locations under `/Users/varnerdamasceno/github
 
 ## Delivery register
 
-Every merged PR appears exactly once, ordered by GitHub merge timestamp converted to `America/Fortaleza`. All final targets are `main`. Integration references are GitHub's `mergeCommit` objects. PRs #14 and #16–#18 have one parent. The other 40 entries have two-parent merge commits.
+Every merged PR appears exactly once, ordered by GitHub merge timestamp converted to `America/Fortaleza`. All final targets are `main`. Integration references are GitHub's `mergeCommit` objects. PRs #14 and #16–#18 have one parent. The other 47 entries have two-parent merge commits.
 
 | PR | Merge date | Target | Integration commit | Delivered concern | Available PR check |
 | --- | --- | --- | --- | --- | --- |
@@ -125,10 +136,17 @@ Every merged PR appears exactly once, ordered by GitHub merge timestamp converte
 | [PR #43](https://github.com/VarnerDamascenoJr/sales-event-project/pull/43) | 2026-11-24 | `main` | [`d763fbe`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/d763fbe70a43e3106c0191fe703959ee5fd76418) | Correct the Loki correlation query for OTLP logs | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/45410140301/job/138501388897) |
 | [PR #44](https://github.com/VarnerDamascenoJr/sales-event-project/pull/44) | 2026-11-30 | `main` | [`3c7e7dc`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/3c7e7dc74c11520f191d7dcb3c1facfe6046e5a1) | Verify trace continuity and correlation over real RabbitMQ | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/46411671591/job/141823883127) |
 | [PR #46](https://github.com/VarnerDamascenoJr/sales-event-project/pull/46) | 2026-12-05 | `main` | [`0c671f5`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/0c671f532c0eeffec97bb0f9136b4f271dd2f53c) | Seed the missing sale item in the email retry integration fixture | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/47562637783/job/145807209105) |
+| [PR #45](https://github.com/VarnerDamascenoJr/sales-event-project/pull/45) | 2026-12-09 | `main` | [`e67d6d3`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/e67d6d316a819e292aae40bdef08a6b0a11b7ad8) | Verify two correlated traces for an approved sale in Tempo | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/46415422467/job/141836763366) |
+| [PR #47](https://github.com/VarnerDamascenoJr/sales-event-project/pull/47) | 2026-12-14 | `main` | [`9b5836a`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/9b5836a8d7317f67f7a670c5ffda9fc85438015d) | Isolate ticket delivery from message decoding and PostgreSQL | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/49334912462/job/151813935584) |
+| [PR #48](https://github.com/VarnerDamascenoJr/sales-event-project/pull/48) | 2026-12-14 | `main` | [`5d40b20`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/5d40b206674f95bb8b2100ae9a5593cac7aef979) | Retrieve project sources and optionally generate cited answers with Ollama | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/49336911289/job/151821097318) |
+| [PR #49](https://github.com/VarnerDamascenoJr/sales-event-project/pull/49) | 2026-12-14 | `main` | [`4cba304`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/4cba30443ba10749b659155cfe1dc7f55a1df28b) | Find the sales flow for English payment approval questions | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/49341625685/job/151838192963) |
+| [PR #50](https://github.com/VarnerDamascenoJr/sales-event-project/pull/50) | 2026-12-15 | `main` | [`78391bc`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/78391bc71bba8494738c5d722f42e9e41e25dd8c) | Separate ticket issuance from email preparation | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/49532700205/job/152500867586) |
+| [PR #51](https://github.com/VarnerDamascenoJr/sales-event-project/pull/51) | 2026-12-16 | `main` | [`5c31591`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/5c31591d3723593f95bc8664a0c90d301019be6e) | Give the retry worker its own processor and share email status updates | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/49791839541/job/153401145293) |
+| [PR #52](https://github.com/VarnerDamascenoJr/sales-event-project/pull/52) | 2026-12-17 | `main` | [`83a1df3`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/83a1df359c004685f9ce9c237b82d8efa8085a7e) | Separate ticket delivery handler tests from workflow tests | [SUCCESS](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/50105900538/job/154489628433) |
 
-## Open correlation coverage
+## Correlation coverage
 
-Sales Event PR #45 proposes a Tempo-backed integration test for the approved sales journey. The candidate checks sale and reservation spans in one trace, and payment, outbox, ticket, and email spans in another trace linked by correlation and transaction IDs. It uses test Collector and Tempo services and logs email locally. Its GitHub check succeeded, and the PR was open on **2026-12-09**. [Sales Event PR #45](https://github.com/VarnerDamascenoJr/sales-event-project/pull/45) · [Candidate CI](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/46415422467/job/141836763366)
+Sales Event PR #45 added a Tempo-backed integration test for the approved sales journey. The test checks sale and reservation spans in one trace, and payment, outbox, ticket, and email spans in another trace linked by correlation and transaction IDs. It uses test Collector and Tempo services and logs email locally. Its GitHub check succeeded. The **2026-12-09** snapshot recorded the PR as open. It merged later that day at [`e67d6d3`](https://github.com/VarnerDamascenoJr/sales-event-project/commit/e67d6d316a819e292aae40bdef08a6b0a11b7ad8), after PR #46. [Sales Event PR #45](https://github.com/VarnerDamascenoJr/sales-event-project/pull/45) · [Candidate CI](https://github.com/VarnerDamascenoJr/sales-event-project/actions/runs/46415422467/job/141836763366)
 
 ## Direct commits and publication boundary
 

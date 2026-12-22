@@ -1,6 +1,6 @@
 # Recorded Activities — OptiFlow
 
-[Project overview](../README.md) · [September journal](../2026-09.md) · [October journal](../2026-10.md) · [November journal](../2026-11.md)
+[Project overview](../README.md) · [September journal](../2026-09.md) · [October journal](../2026-10.md) · [November journal](../2026-11.md) · [December journal](../2026-12.md)
 
 Collected on **2026-11-14** from Git, source documentation/study summaries, all **63 merged PRs**, and latest available checks at baseline `b96520fec39e2b865104e45b5c8e6dfeb511c096`. Specific problems remain sections within four broad areas.
 
